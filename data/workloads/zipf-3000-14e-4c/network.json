@@ -1,0 +1,10 @@
+{
+  "edge_nodes": 14,
+  "cloud_nodes": 4,
+  "edge_configuration": "heterogeneous",
+  "edge_to_edge_mib_s": 70,
+  "edge_to_cloud_mib_s": 10,
+  "cloud_to_cloud_mib_s": 40,
+  "edge_to_registry_mib_s": 20,
+  "cloud_to_registry_mib_s": 40
+}

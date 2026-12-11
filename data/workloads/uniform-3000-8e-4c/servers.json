@@ -1,0 +1,206 @@
+[
+    {
+        "server_id": 1,
+        "max_containers": 12,
+        "container_used": 0,
+        "bandwidth": 44209765,
+        "cache_used": 0,
+        "cache_size": 25769803776,
+        "coordinates": [
+            11666.6667,
+            11666.6667
+        ],
+        "CPU_frequency": 7,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 2,
+        "max_containers": 20,
+        "container_used": 0,
+        "bandwidth": 45145975,
+        "cache_used": 0,
+        "cache_size": 39728447488,
+        "coordinates": [
+            11666.6667,
+            35000.0
+        ],
+        "CPU_frequency": 9,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 3,
+        "max_containers": 12,
+        "container_used": 0,
+        "bandwidth": 43125904,
+        "cache_used": 0,
+        "cache_size": 47244640256,
+        "coordinates": [
+            11666.6667,
+            58333.3333
+        ],
+        "CPU_frequency": 7,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 4,
+        "max_containers": 16,
+        "container_used": 0,
+        "bandwidth": 45766200,
+        "cache_used": 0,
+        "cache_size": 23622320128,
+        "coordinates": [
+            35000.0,
+            11666.6667
+        ],
+        "CPU_frequency": 6,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 5,
+        "max_containers": 20,
+        "container_used": 0,
+        "bandwidth": 34696786,
+        "cache_used": 0,
+        "cache_size": 46170898432,
+        "coordinates": [
+            35000.0,
+            35000.0
+        ],
+        "CPU_frequency": 5,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 6,
+        "max_containers": 16,
+        "container_used": 0,
+        "bandwidth": 44170208,
+        "cache_used": 0,
+        "cache_size": 48318382080,
+        "coordinates": [
+            35000.0,
+            58333.3333
+        ],
+        "CPU_frequency": 5,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 7,
+        "max_containers": 12,
+        "container_used": 0,
+        "bandwidth": 22668672,
+        "cache_used": 0,
+        "cache_size": 23622320128,
+        "coordinates": [
+            58333.3333,
+            11666.6667
+        ],
+        "CPU_frequency": 9,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 8,
+        "max_containers": 19,
+        "container_used": 0,
+        "bandwidth": 35819788,
+        "cache_used": 0,
+        "cache_size": 39728447488,
+        "coordinates": [
+            58333.3333,
+            35000.0
+        ],
+        "CPU_frequency": 5,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 9,
+        "max_containers": 22,
+        "container_used": 0,
+        "bandwidth": 15728640,
+        "cache_used": 0,
+        "cache_size": 48318382080,
+        "coordinates": [
+            100000,
+            100000
+        ],
+        "CPU_frequency": 9,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 10,
+        "max_containers": 22,
+        "container_used": 0,
+        "bandwidth": 15728640,
+        "cache_used": 0,
+        "cache_size": 48318382080,
+        "coordinates": [
+            100000,
+            100000
+        ],
+        "CPU_frequency": 9,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 11,
+        "max_containers": 22,
+        "container_used": 0,
+        "bandwidth": 10485760,
+        "cache_used": 0,
+        "cache_size": 48318382080,
+        "coordinates": [
+            100000,
+            100000
+        ],
+        "CPU_frequency": 9,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    },
+    {
+        "server_id": 12,
+        "max_containers": 22,
+        "container_used": 0,
+        "bandwidth": 12582912,
+        "cache_used": 0,
+        "cache_size": 48318382080,
+        "coordinates": [
+            100000,
+            100000
+        ],
+        "CPU_frequency": 9,
+        "images": [],
+        "layers": [],
+        "download_layer_size": 0,
+        "layer_download_queue": []
+    }
+]
